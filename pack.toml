@@ -1,0 +1,10 @@
+[custom.all.hashable-derive]
+type = "local"
+path = "."
+ipkg = "hashable-derive.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.hashable-derive-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"
