@@ -21,7 +21,7 @@ import Language.Mk
 
 export
 Hashable Double where
-  hashWithSalt salt d = hashWithSalt salt $ cast {to=Bits64} d
+  hashWithSalt salt d = hashWithSalt salt $ show d
 
 %runElab derive "Constant" [Hashable]
 %runElab derive "UserName" [Hashable]
