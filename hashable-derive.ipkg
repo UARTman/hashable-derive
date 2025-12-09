@@ -3,7 +3,7 @@ version = 0.1.0
 authors = "Anton Gusev"
 -- maintainers =
 -- license =
--- brief =
+brief = "Facilities for deriving interface `Hashable` from package `hashable`."
 -- readme =
 -- homepage =
 -- sourceloc =
@@ -19,6 +19,7 @@ depends = elab-util
 
 -- modules to install
 modules = Derive.Hashable
+        , Data.Hashable.Base
 
 -- main file (i.e. file to load at REPL)
 -- main =
