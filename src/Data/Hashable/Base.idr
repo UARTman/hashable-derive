@@ -14,7 +14,9 @@ import Language.Mk
 %runElab derive "ModuleIdent" [Hashable]
 %runElab derive "VirtualIdent" [Hashable]
 %runElab derive "OriginDesc" [Hashable]
-%runElab derive "FC" [Hashable]
+Hashable FC where
+  hashWithSalt salt _ = salt
+-- %runElab derive "FC" [Hashable]
 %runElab derive "WithFC" [Hashable]
 %runElab derive "NameType" [Hashable]
 %runElab derive "PrimType" [Hashable]
